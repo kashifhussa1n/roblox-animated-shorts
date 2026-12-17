@@ -1,0 +1,24 @@
+{
+  "title": "Karma Has a 24-Hour Delay",
+  "speakers": {
+    "N": {"name": "Narrator", "cast": "HERO", "pitch": 1.4, "tempo": 0.9, "caption_color": "#FFFFFF"},
+    "L": {"name": "Lily", "cast": "LITTLE_SISTER", "pitch": 1.3, "tempo": 0.88, "caption_color": "#FF9BC8"},
+    "J": {"name": "Jay", "cast": "BEST_FRIEND", "pitch": 1.12, "tempo": 0.95, "caption_color": "#7AD2FF"}
+  },
+  "voice": {
+    "narration": "voice/raw/narration.mp3",
+    "clips": {"L:Miks? Miks? Miks?": "voice/raw/lily_knock.mp3", "L:I'm winning!": "voice/raw/lily_win.mp3", "J:Bro, is that your mini-me?": "voice/raw/jay.mp3"}
+  },
+  "music": {"file": "audio/music.mp3", "db": -25, "fade_out": 2.0},
+  "captions": {"font": "", "size": 118, "y": 1400, "label_y": 250, "numbers": true},
+  "labels": [{"beat": 1, "from": 0, "to": 1, "text": "MONDAY"}, {"beat": 2, "from": 0, "to": 1, "text": "TUESDAY"}],
+  "sfx": [
+    {"kind": "honk", "beat": 1, "word": "honk"},
+    {"kind": "splash", "beat": 4, "word": "splash", "gain": 0.8},
+    {"kind": "whoosh", "beat": 9, "word": "pied"}, {"kind": "splat", "beat": 9, "word": "pied", "offset": 0.2},
+    {"kind": "chime", "beat": 16, "word": "warm"},
+    {"kind": "blips", "beat": 14, "frac": 0.5, "dur": 3.0, "gain": 0.8},
+    {"kind": "slam", "beat": 22, "frac": 0.15}
+  ],
+  "render": {"workers": 2}
+}

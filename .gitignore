@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.blend1
+assets/tex/*.png
+assets/tex/*.jpg
+assets/models/
+assets/fonts/
+*.log

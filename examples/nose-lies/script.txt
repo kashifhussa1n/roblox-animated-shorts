@@ -1,0 +1,9 @@
+# Example script: one beat per line. "NAME: text" = a character line.
+In this town, every time you lie, your nose turns bright red for a whole day.
+Mr. Patel said his food was healthy. Red nose.
+My best friend said he finished his homework. Red nose.
+And then there's my little sister.
+LILY: I ate the last cookie. Sorry.
+She never lies. Not even once.
+So today, I told her the truth too. I'm proud of you.
+And my nose stayed normal.
