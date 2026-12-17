@@ -21,7 +21,7 @@ DEFAULT_CONFIG = {
 def blender_exe():
     cands = [os.environ.get('RSS_BLENDER', ''), shutil.which('blender') or '']
     if sys.platform == 'win32':
-        for root in (r'C:\Program Files\Blender Foundation'):
+        for root in (r'C:\Program Files\Blender Foundation',):
             cands += sorted(glob.glob(os.path.join(root, '*', 'blender.exe')), reverse=True) + [os.path.join(root, 'blender.exe')]
     elif sys.platform == 'darwin':
         cands.append('/Applications/Blender.app/Contents/MacOS/Blender')
